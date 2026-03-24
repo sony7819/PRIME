@@ -1,0 +1,49 @@
+# Environment & Secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project-specific
+cache/
+logs/
+results/
+*.parquet
+*.pkl
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Execution (not included in public repo)
+execution/
